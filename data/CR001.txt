@@ -1,0 +1,6 @@
+Upgrade Oracle 19c on prod-db-01
+1. Stop database service
+2. Take backup
+3. Apply patch
+4. Start database service
+5. Verify application

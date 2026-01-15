@@ -1,0 +1,6 @@
+Apply security patch
+Oracle database prod-db-05
+1. Stop services
+2. Apply PSU patch 19c
+3. Start services
+4. Validate application

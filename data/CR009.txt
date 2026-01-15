@@ -1,0 +1,5 @@
+Supported versions
+1. 19c
+2. 18c
+3. 12c
+4. Select target version

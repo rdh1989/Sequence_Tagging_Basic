@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sequence Tagging Tool</title>
+  <style>
+    body { font-family: Arial; margin: 25px; }
+    .token-container { display: flex; flex-wrap: wrap; gap: 10px; }
+    .token-box {
+      border: 1px solid #aaa;
+      border-radius: 6px;
+      padding: 6px;
+      min-width: 110px;
+      text-align: center;
+    }
+    .token-text { font-weight: bold; margin-bottom: 5px; }
+    .warn { border: 2px solid red; }
+  </style>
+</head>
+
+<body>
+<h2>Sequence Tagging Annotation Tool</h2>
+
+CR ID:<br>
+<input id="cr_id" value="CR-001"><br><br>
+
+Raw CR Text:<br>
+<textarea id="text" rows="8" cols="90"></textarea><br><br>
+
+<button onclick="tokenize()">Tokenize + Auto-Tag</button>
+<button onclick="exportAll()">Export Dataset</button>
+
+<hr>
+
+<div id="tokens" class="token-container"></div>
+
+<br>
+<button onclick="save()">💾 Save</button>
+
+<script src="/static/script.js"></script>
+</body>
+</html>

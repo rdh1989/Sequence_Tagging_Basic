@@ -1,0 +1,37 @@
+{
+  "cr_id": "CR-008",
+  "tokens": [
+    "database",
+    "maintenance",
+    "activity",
+    "target",
+    "servers",
+    "1.",
+    "prod-db-01",
+    "2.",
+    "prod-db-02",
+    "3.",
+    "prod-db-03",
+    "4.",
+    "perform",
+    "health",
+    "check"
+  ],
+  "tags": [
+    "O",
+    "O",
+    "O",
+    "O",
+    "O",
+    "B-STEP",
+    "B-SERVER",
+    "B-STEP",
+    "B-SERVER",
+    "B-STEP",
+    "B-SERVER",
+    "B-STEP",
+    "O",
+    "O",
+    "O"
+  ]
+}

@@ -1,0 +1,6 @@
+Upgrade MySQL 5.7 on qa-db-04
+1. Stop mysql
+2. Upgrade binaries
+3. Start mysql
+4. Test queries
+5. Update documentation

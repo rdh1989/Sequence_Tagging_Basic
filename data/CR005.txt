@@ -1,0 +1,6 @@
+Patch Oracle database on prod-db-03
+Version details
+1. Oracle 19c
+2. Restart services
+3. Monitor logs
+4. Complete change

@@ -1,0 +1,6 @@
+Database maintenance activity
+Target servers
+1. prod-db-01
+2. prod-db-02
+3. prod-db-03
+4. Perform health check

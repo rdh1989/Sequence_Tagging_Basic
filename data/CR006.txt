@@ -1,0 +1,6 @@
+Rollback Oracle patch on prod-db-01
+1. Stop database
+2. Restore backup
+3. Start database
+4. Validate data
+5. Inform users

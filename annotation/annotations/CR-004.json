@@ -1,0 +1,43 @@
+{
+  "cr_id": "CR-004",
+  "tokens": [
+    "upgrade",
+    "database",
+    "software",
+    "supported",
+    "versions",
+    "1.",
+    "oracle",
+    "19c",
+    "2.",
+    "oracle",
+    "18c",
+    "3.",
+    "oracle",
+    "12c",
+    "4.",
+    "proceed",
+    "with",
+    "upgrade"
+  ],
+  "tags": [
+    "O",
+    "O",
+    "O",
+    "O",
+    "O",
+    "B-STEP",
+    "B-SOFTWARE",
+    "B-VERSION",
+    "B-STEP",
+    "B-SOFTWARE",
+    "B-VERSION",
+    "B-STEP",
+    "B-SOFTWARE",
+    "B-VERSION",
+    "B-STEP",
+    "O",
+    "O",
+    "O"
+  ]
+}

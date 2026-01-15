@@ -1,0 +1,6 @@
+Install Oracle 21c on stage-db-01
+1. Prepare server
+2. Install binaries
+3. Configure database
+4. Run health check
+5. Notify stakeholders

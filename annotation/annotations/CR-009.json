@@ -1,0 +1,31 @@
+{
+  "cr_id": "CR-009",
+  "tokens": [
+    "supported",
+    "versions",
+    "1.",
+    "19c",
+    "2.",
+    "18c",
+    "3.",
+    "12c",
+    "4.",
+    "select",
+    "target",
+    "version"
+  ],
+  "tags": [
+    "O",
+    "O",
+    "B-STEP",
+    "B-VERSION",
+    "B-STEP",
+    "B-VERSION",
+    "B-STEP",
+    "B-VERSION",
+    "B-STEP",
+    "O",
+    "O",
+    "O"
+  ]
+}

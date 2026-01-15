@@ -1,0 +1,6 @@
+Restart MySQL 8.0 service on test-db-02
+1. Stop mysql service
+2. Clear cache
+3. Start mysql service
+4. Validate connection
+5. Close change

@@ -1,0 +1,6 @@
+Upgrade database software
+Supported versions
+1. Oracle 19c
+2. Oracle 18c
+3. Oracle 12c
+4. Proceed with upgrade
