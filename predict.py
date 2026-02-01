@@ -31,5 +31,6 @@ def predict(tokens):
     preds = logits.argmax(-1)[0].tolist()
     return list(zip(tokens, [idx2tag[p] for p in preds]))
 
-test = ["upgrade","oracle","19c","on","GBL97434"]
+test = ["upgrade","oracle","19c","on","PROD97434"]
 print(predict(test))
+
